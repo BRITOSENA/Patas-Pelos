@@ -1,63 +1,141 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PATAS & PELOS</title>
+    <title>Remédios | Patas & Pelos</title>
     <link rel="stylesheet" href="Remedio.css">
 </head>
+
 <body>
-<nav class="nav">
-    <a href="http://127.0.0.1:5500/INDEX.HTML"><img src="IMG/LOGO.png" alt="" class="LOGO"></a>
-    <ul class="nav-list">
-        <a href="#" class="a">
-            <li>
-                <b>
-                    INICIO
-                </b>            
-        </li>
-    </a>
-        <a href="#SOBRE" class="a">
-            <li>
-                <b>
-            SOBRE
-        </b> 
-        </li>
-    </a>
-        <a href="#SUPORTE" class="a">
-            <li>
-                <b>
-            SUPORTE
-        </b> 
-        </li>
-    </a>
-    </ul>
-</nav>
 
+    <nav class="nav">
+        <a href="INDEX.HTML">
+            <img src="IMG/LOGO.png" alt="Logo Patas & Pelos" class="LOGO">
+        </a>
 
-    <div class="PRINCIPAL">
+        <ul class="nav-list">
+            <li><a href="INDEX.HTML"><b>INÍCIO</b></a></li>
+            <li><a href="#SOBRE"><b>SOBRE</b></a></li>
+            <li><a href="cadastro.html"><b>CADASTRO</b></a></li>
+            <li><a href="#SUPORTE"><b>SUPORTE</b></a></li>
+        </ul>
+    </nav>
 
-</div>
-<section class="LINK">
-<div>
-    <a href="http://127.0.0.1:5500/C%C3%A3es.html"><button type="submit" class="ração" id="remedio"><p>CANEX ORIGINAL: <br> Os antiparasitários são produtos utilizados para auxiliar no controle e combate de parasitas que podem afetar os animais, como alguns tipos de vermes. Esses parasitas podem causar desconforto, alterações digestivas e prejudicar o aproveitamento dos nutrientes. O tratamento adequado ajuda a manter o pet protegido e contribui para sua saúde e bem-estar. A indicação do produto deve considerar a espécie, idade e peso do animal.</p></button></a>
-    <a href="http://127.0.0.1:5500/gatos.html"><button type="submit" class="REMEDIOS" id="remedio"><p> VETIOLATE:<br>Os antissépticos veterinários são utilizados principalmente na higienização e nos cuidados externos da pele. Eles ajudam a reduzir a presença de microrganismos na região tratada e podem fazer parte dos cuidados de higiene e proteção da pele do animal. O produto deve ser utilizado somente conforme as indicações do fabricante, especialmente porque diferentes espécies podem ter necessidades e sensibilidades diferentes.</p></button></a>
-    <a href="http://127.0.0.1:5500/passaros.html"><button type="submit" class="banho" id="remedio"><p>SUPLEMENTO: <br>Os suplementos vitamínicos e minerais fornecem nutrientes que podem auxiliar na manutenção das funções normais do organismo do pet. Dependendo da formulação, podem contribuir para a manutenção da saúde geral, disposição, pele, pelos e outras funções nutricionais. Eles não substituem uma alimentação equilibrada e devem ser escolhidos de acordo com as necessidades específicas do animal.</p></button></a>
-</div>
+    <header class="PRINCIPAL">
+        <img src="IMG/inicioremedios.png" alt="Banner da página de remédios">
+    </header>
 
-<section>
-    <section class="comida">
-        <div>
-            SAÚDE: <br>
-            A comida de seu pet é a coisa que mais vai afetar a disposição e produtividade diaria, uma alimentação incorreta pode acarretar uma intoxicação alimentar, menor imunidade, problemas digestivos e em casos mais graves pode levar a morte, por isso conte conosco para indicar o melhor tipo de ração para seu pet!
-        </div>
-</section>
+    <main>
 
-<footer id="SUPORTE">
-<P class="CNPJ">CNPJ:  xxxx-xxxxx-xxx</P>
-<b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b> 
-<a href="http://127.0.0.1:5500/c%20vira.html"><b class="ajuda">PRECISO DE AJUDA</b></a>
-</footer>
+        <section class="apresentacao" id="SOBRE">
+            <span>CUIDADO E PROTEÇÃO</span>
+            <h1>REMÉDIOS E SUPLEMENTOS</h1>
+            <p>
+                Aqui você encontra opções de produtos para auxiliar
+                nos cuidados com a saúde e o bem-estar do seu pet.
+                Organizamos os itens por nome para facilitar sua visualização.
+            </p>
+        </section>
+
+        <section class="catalogo">
+
+            <article class="produto">
+                <div class="foto">
+                    <img src="IMG/REMEDIO PARA pet.jpg" alt="Canex Original">
+                </div>
+
+                <div class="conteudo">
+                    <span class="numero">01 / PRODUTO</span>
+                    <h2>CANEX ORIGINAL</h2>
+
+                    <p>
+                        Os antiparasitários são produtos utilizados para auxiliar
+                        no controle e combate de parasitas que podem afetar os animais,
+                        como alguns tipos de vermes. Esses parasitas podem causar
+                        desconforto, alterações digestivas e prejudicar o aproveitamento
+                        dos nutrientes.
+                    </p>
+
+                    <p>
+                        O tratamento adequado ajuda a manter o pet protegido e contribui
+                        para sua saúde e bem-estar. A indicação do produto deve considerar
+                        a espécie, idade e peso do animal.
+                    </p>
+                </div>
+            </article>
+
+            <article class="produto">
+                <div class="foto">
+                    <img src="IMG/suplemento para pets.jpg" alt="Suplemento">
+                </div>
+
+                <div class="conteudo">
+                    <span class="numero">02 / PRODUTO</span>
+                    <h2>SUPLEMENTO</h2>
+
+                    <p>
+                        Os suplementos vitamínicos e minerais fornecem nutrientes
+                        que podem auxiliar na manutenção das funções normais do
+                        organismo do pet.
+                    </p>
+
+                    <p>
+                        Dependendo da formulação, podem contribuir para a manutenção
+                        da saúde geral, disposição, pele, pelos e outras funções
+                        nutricionais. Eles não substituem uma alimentação equilibrada
+                        e devem ser escolhidos de acordo com as necessidades específicas
+                        do animal.
+                    </p>
+                </div>
+            </article>
+
+            <article class="produto">
+                <div class="foto">
+                    <img src="IMG/remedio para pets.jpg" alt="Vetiolate">
+                </div>
+
+                <div class="conteudo">
+                    <span class="numero">03 / PRODUTO</span>
+                    <h2>VETIOLATE</h2>
+
+                    <p>
+                        Os antissépticos veterinários são utilizados principalmente
+                        na higienização e nos cuidados externos da pele. Eles ajudam
+                        a reduzir a presença de microrganismos na região tratada e
+                        podem fazer parte dos cuidados de higiene e proteção da pele
+                        do animal.
+                    </p>
+
+                    <p>
+                        O produto deve ser utilizado somente conforme as indicações
+                        do fabricante, especialmente porque diferentes espécies podem
+                        ter necessidades e sensibilidades diferentes.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="informacao">
+            <h2>SAÚDE É CUIDADO</h2>
+            <p>
+                Cuidar da saúde do seu pet é essencial para garantir mais qualidade
+                de vida, disposição e bem-estar. O uso correto de produtos veterinários
+                pode auxiliar na rotina de cuidados, sempre respeitando as necessidades
+                de cada animal.
+            </p>
+        </section>
+
+    </main>
+
+    <footer id="SUPORTE">
+        <p class="CNPJ">CNPJ: xxxx-xxxxx-xxx</p>
+        <b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b>
+        <a href="cvira.html"><b class="ajuda">PRECISO DE AJUDA</b></a>
+    </footer>
 
 </body>
+
 </html>

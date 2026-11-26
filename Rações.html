@@ -1,63 +1,282 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PATAS & PELOS</title>
+    <title>Rações | Patas & Pelos</title>
     <link rel="stylesheet" href="Ração.css">
 </head>
+
 <body>
-<nav class="nav">
-    <a href="http://127.0.0.1:5500/INDEX.HTML"><img src="IMG/LOGO.png" alt="" class="LOGO"></a>
-    <ul class="nav-list">
-        <a href="#" class="a">
-            <li>
-                <b>
-                    INICIO
-                </b>            
-            </li>
+
+    <nav class="nav">
+
+        <a href="INDEX.HTML">
+            <img src="IMG/LOGO.png" alt="Patas & Pelos" class="LOGO">
         </a>
-        <a href="#SOBRE" class="a">
-            <li>
-                <b>
-            SOBRE
-        </b> 
-        </li>
-    </a>
-        <a href="#SUPORTE" class="a">
-            <li>
-                <b>
-            SUPORTE
-        </b> 
-        </li>
-    </a>
-    </ul>
-</nav>
 
-<div class="PRINCIPAL"></div>
+        <ul class="nav-list">
+            <li><a href="INDEX.HTML">INÍCIO</a></li>
+            <li><a href="#SOBRE">SOBRE</a></li>
+            <li><a href="cadastro.html">CADASTRO</a></li>
+            <li><a href="#SUPORTE">SUPORTE</a></li>
+        </ul>
 
-<section class="LINK">
-<div>
-    <a href="http://127.0.0.1:5500/C%C3%A3es.html"><button type="submit" class="ração"><h6>RAÇÕES PARA CÃES</h6></button></a>
-    <a href="http://127.0.0.1:5500/gatos.html"><button type="submit" class="REMEDIOS"><h6>RAÇÕES PARA GATOS</h6></button></a>
-    <a href="http://127.0.0.1:5500/passaros.html"><button type="submit" class="banho"><h6>RAÇÕES PARA PÁSSAROS</h6></button></a>
-    <a href="http://127.0.0.1:5500/peixes.html"><button type="submit" class="tosa"><h6>RAÇÕES PARA PEIXES</h6></button></a>
-    <a href="http://127.0.0.1:5500/roedores.html"><button type="submit" class="HOTEL"><h6>RAÇÕES PARA ROEDORS</h6></button></a> 
-</div>
-</section>
+    </nav>
 
-<section class="comida">
-    <div>
-        ALIMENTAÇÃO: <br>
-        A comida de seu pet é a coisa que mais vai afetar a disposição e produtividade diaria, uma alimentação incorreta pode acarretar uma intoxicação alimentar, menor imunidade, problemas digestivos e em casos mais graves pode levar a morte, por isso conte conosco para indicar o melhor tipo de ração para seu pet!
-    </div>
-</section>
+    <header class="PRINCIPAL" id="inicio">
+        <img src="IMG/Rações_principal.jpg" alt="Rações Patas & Pelos">
+    </header>
 
-<footer id="SUPORTE">
-<p class="CNPJ">CNPJ:  xxxx-xxxxx-xxx</p>
-<b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b> 
-<a href="http://127.0.0.1:5500/c%20vira.html"><b class="ajuda">PRECISO DE AJUDA</b></a>
-</footer>
+    <main>
+
+        <section class="apresentacao" id="SOBRE">
+
+            <span>ALIMENTAÇÃO E BEM-ESTAR</span>
+
+            <h1>O MELHOR PARA SEU PET!</h1>
+
+            <p>
+                Cada animal merece uma alimentação especial.
+                Na Patas & Pelos, você encontra opções de rações
+                para cães, gatos, roedores, peixes e aves.
+
+                Conheça as necessidades de cada pet e descubra
+                a alimentação ideal para o seu companheiro.
+            </p>
+
+        </section>
+
+        <nav class="atalhos" aria-label="Tipos de ração">
+
+            <a href="#caes">CÃES</a>
+            <a href="#gatos">GATOS</a>
+            <a href="#roedores">ROEDORES</a>
+            <a href="#peixes">PEIXES</a>
+            <a href="#aves">AVES</a>
+
+        </nav>
+
+        <div class="catalogo">
+
+            <section class="categoria" id="caes">
+
+                <div class="foto">
+                    <img src="IMG/Ração para cães.jpg"
+                         alt="Rações para cães"
+                         loading="lazy">
+                </div>
+
+                <div class="conteudo">
+
+                    <span class="numero">01 / ALIMENTAÇÃO CANINA</span>
+
+                    <h2>RAÇÕES PARA CÃES</h2>
+
+                    <p>
+                        Seu cachorro merece uma alimentação
+                        que acompanhe todas as fases da vida.
+                        Uma ração adequada fornece nutrientes
+                        importantes para a manutenção da saúde,
+                        energia e qualidade de vida.
+                    </p>
+
+                    <p>
+                        Existem opções para filhotes, adultos,
+                        idosos e cães de diferentes portes.
+                        A escolha deve considerar as necessidades
+                        específicas de cada animal.
+                    </p>
+
+                    <a href="Cães.html" class="botao">
+                        CONHECER RAÇÕES PARA CÃES
+                    </a>
+
+                </div>
+
+            </section>
+
+            <section class="categoria" id="gatos">
+
+                <div class="foto">
+                    <img src="IMG/Ração para gatos.jpg"
+                         alt="Rações para gatos"
+                         loading="lazy">
+                </div>
+
+                <div class="conteudo">
+
+                    <span class="numero">02 / ALIMENTAÇÃO FELINA</span>
+
+                    <h2>RAÇÕES PARA GATOS</h2>
+
+                    <p>
+                        Os gatos possuem necessidades nutricionais
+                        próprias e precisam de uma alimentação
+                        desenvolvida especialmente para eles.
+                    </p>
+
+                    <p>
+                        Uma boa ração ajuda a fornecer proteínas,
+                        vitaminas e minerais essenciais.
+                        Também existem alimentos específicos
+                        para filhotes, adultos, idosos e gatos
+                        com necessidades especiais.
+                    </p>
+
+                    <a href="gatos.html" class="botao">
+                        CONHECER RAÇÕES PARA GATOS
+                    </a>
+
+                </div>
+
+            </section>
+
+            <section class="categoria" id="roedores">
+
+                <div class="foto">
+                    <img src="IMG/Ração para roedores.jpg"
+                         alt="Rações para roedores"
+                         loading="lazy">
+                </div>
+
+                <div class="conteudo">
+
+                    <span class="numero">03 / PEQUENOS COMPANHEIROS</span>
+
+                    <h2>RAÇÕES PARA ROEDORES</h2>
+
+                    <p>
+                        Hamsters, porquinhos-da-índia e outros
+                        pequenos animais possuem necessidades
+                        alimentares diferentes.
+                    </p>
+
+                    <p>
+                        Cada espécie precisa de uma dieta
+                        apropriada, que pode incluir alimentos
+                        específicos, fibras e outros nutrientes.
+                        Uma alimentação correta contribui para
+                        a saúde e o bem-estar desses pets.
+                    </p>
+
+                    <a href="roedores.html" class="botao">
+                        CONHECER RAÇÕES PARA ROEDORES
+                    </a>
+
+                </div>
+
+            </section>
+
+            <section class="categoria" id="peixes">
+
+                <div class="foto">
+                    <img src="IMG/Ração para raçaõ para peixes.jpg"
+                         alt="Rações para peixes"
+                         loading="lazy">
+                </div>
+
+                <div class="conteudo">
+
+                    <span class="numero">04 / VIDA AQUÁTICA</span>
+
+                    <h2>RAÇÕES PARA PEIXES</h2>
+
+                    <p>
+                        Os peixes também precisam de uma
+                        alimentação equilibrada para manter
+                        sua saúde e desenvolvimento.
+                    </p>
+
+                    <p>
+                        Existem rações em flocos, grânulos
+                        e outros formatos, desenvolvidas
+                        para diferentes espécies e hábitos
+                        alimentares. A quantidade oferecida
+                        também merece atenção para preservar
+                        a qualidade da água.
+                    </p>
+
+                    <a href="peixes.html" class="botao">
+                        CONHECER RAÇÕES PARA PEIXES
+                    </a>
+
+                </div>
+
+            </section>
+
+            <section class="categoria" id="aves">
+
+                <div class="foto">
+                    <img src="IMG/Ração para passaros.jpg"
+                         alt="Rações para aves"
+                         loading="lazy">
+                </div>
+
+                <div class="conteudo">
+
+                    <span class="numero">05 / ALIMENTAÇÃO DAS AVES</span>
+
+                    <h2>RAÇÕES PARA AVES</h2>
+
+                    <p>
+                        Calopsitas, periquitos, canários
+                        e outras aves precisam de uma alimentação
+                        adequada às suas características.
+                    </p>
+
+                    <p>
+                        Alimentos formulados para cada espécie
+                        ajudam a fornecer nutrientes importantes.
+                        A dieta pode variar conforme a ave,
+                        sua idade e suas necessidades específicas.
+                    </p>
+
+                    <a href="passaros.html" class="botao">
+                        CONHECER RAÇÕES PARA AVES
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <section class="informacao">
+
+            <h2>ALIMENTAÇÃO É CUIDADO!</h2>
+
+            <p>
+                Escolher a ração certa é uma forma de cuidar
+                da saúde e da felicidade do seu animal.
+
+                Na Patas & Pelos, valorizamos uma alimentação
+                adequada para cada espécie e fase da vida.
+
+                Em caso de dúvidas sobre a dieta do seu pet,
+                procure orientação veterinária.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer id="SUPORTE">
+
+        <p class="CNPJ">
+            CNPJ: xxxx-xxxxx-xxx
+        </p>
+
+        <b class="TELEFONE">
+            TELEFONE: xxxxx-xxxxxx
+        </b>
+
+        <a href="cvira.html">
+            <b class="ajuda">PRECISO DE AJUDA</b>
+        </a>
+
+    </footer>
 
 </body>
 </html>
