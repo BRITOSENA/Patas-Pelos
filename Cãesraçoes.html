@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAÇÕES PARA CÃES | Patas & Pelos</title>
+    <link rel="stylesheet" href="RacoesProdutos.css">
+    <script src="RacoesProdutos.js" defer></script>
+</head>
+<body>
+    <nav class="nav">
+        <a href="INDEX.HTML" class="logo-link"><img src="IMG/LOGO.png" alt="Patas & Pelos" class="LOGO"></a>
+        <ul class="nav-list">
+            <li><a href="INDEX.HTML">INÍCIO</a></li>
+            <li><a href="Rações.html">RAÇÕES</a></li>
+            <li><a href="#PRODUTOS">PRODUTOS</a></li>
+            <li><a href="#CARRINHO">PEDIDO <span id="contador-carrinho" class="contador">0</span></a></li>
+        </ul>
+    </nav>
+
+    <header class="PRINCIPAL">
+        <img src="IMG/Rações_principal.jpg" alt="Banner da seção de rações Patas & Pelos">
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <span>ALIMENTAÇÃO CANINA</span>
+            <h1>RAÇÕES PARA CÃES</h1>
+            <p>Alimentação para acompanhar cada fase da vida do seu cachorro. Escolha de acordo com a idade, o porte e as necessidades dele.</p>
+            <a href="#PRODUTOS" class="botao">CONHECER AS DUAS OPÇÕES</a>
+        </section>
+
+        <section class="navegacao-tipos" aria-label="Outros tipos de ração">
+            <a href="Cãesraçoes.html">CÃES</a>
+            <a href="gatosraçoes.html">GATOS</a>
+            <a href="roedoresraçoes.html">ROEDORES</a>
+            <a href="peixesraçoes.html">PEIXES</a>
+            <a href="passarosraçoes.html">AVES</a>
+        </section>
+
+        <section class="catalogo" id="PRODUTOS" aria-label="Opções de alimentação para Cães">
+            <div class="titulo-catalogo">
+                <span>CONHEÇA AS OPÇÕES</span>
+                <h2>ESCOLHA A RAÇÃO IDEAL</h2>
+                <p>Veja as características das duas opções e adicione ao seu pedido.</p>
+            </div>
+            <article class="produto" id="produto-1">
+                <div class="foto">
+                    <img src="IMG/Ração para cães.jpg" alt="Ilustração da categoria de rações para cães" loading="lazy">
+                </div>
+                <div class="conteudo">
+                    <span class="numero">01 / ALIMENTAÇÃO CANINA</span>
+                    <h3>Ração para cães filhotes</h3>
+                    <strong class="subtitulo">Crescimento e desenvolvimento</strong>
+                    <p>Alimento formulado para a fase de crescimento, com nutrientes adequados ao desenvolvimento de filhotes. A quantidade e a frequência de alimentação variam conforme porte e idade.</p>
+                    <p class="indicacao">Indicada para cães em fase de crescimento.</p>
+                    <div class="compra">
+                        <div class="valor">
+                            <small>Preço de exemplo</small>
+                            <strong data-preco="cao-filhotes">—</strong>
+                        </div>
+                        <button class="botao adicionar" type="button" data-produto="cao-filhotes">Adicionar ao carrinho</button>
+                    </div>
+                </div>
+            </article>
+            <article class="produto" id="produto-2">
+                <div class="foto">
+                    <img src="IMG/Ração para cães.jpg" alt="Ilustração da categoria de rações para cães" loading="lazy">
+                </div>
+                <div class="conteudo">
+                    <span class="numero">02 / ALIMENTAÇÃO CANINA</span>
+                    <h3>Ração para cães adultos</h3>
+                    <strong class="subtitulo">Nutrição para o dia a dia</strong>
+                    <p>Opção de alimento completo para a manutenção da saúde dos cães adultos. Considere o porte, o nível de atividade e possíveis necessidades específicas na escolha.</p>
+                    <p class="indicacao">Indicada para cães adultos.</p>
+                    <div class="compra">
+                        <div class="valor">
+                            <small>Preço de exemplo</small>
+                            <strong data-preco="cao-adultos">—</strong>
+                        </div>
+                        <button class="botao adicionar" type="button" data-produto="cao-adultos">Adicionar ao carrinho</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="carrinho" id="CARRINHO">
+            <div class="cabecalho-carrinho">
+                <div>
+                    <span>SUAS ESCOLHAS</span>
+                    <h2>MEU CARRINHO</h2>
+                    <p>O carrinho é compartilhado entre as cinco páginas de rações.</p>
+                </div>
+                <span class="etiqueta">Valores ilustrativos</span>
+            </div>
+            <div id="itens-carrinho" class="itens-carrinho" aria-live="polite"></div>
+            <div class="resumo-pedido">
+                <div>
+                    <span>Total dos produtos</span>
+                    <strong id="total-pedido">R$ 0,00</strong>
+                </div>
+                <small>Frete e disponibilidade devem ser confirmados com a loja.</small>
+                <div class="acoes-pedido">
+                    <button type="button" class="botao" id="finalizar-whatsapp">SOLICITAR PEDIDO PELO WHATSAPP</button>
+                    <button type="button" class="botao secundario" id="copiar-pedido">COPIAR PEDIDO</button>
+                </div>
+                <p id="mensagem-status" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="informacao">
+            <h2>ALIMENTAÇÃO É CUIDADO!</h2>
+            <p>Escolha alimentos adequados à espécie e à fase de vida do seu pet. As opções e preços desta demonstração devem ser substituídos pelos produtos realmente comercializados. Para orientações específicas, consulte um médico-veterinário.</p>
+        </section>
+    </main>
+
+    <footer id="SUPORTE">
+        <p class="CNPJ">CNPJ: xxxx-xxxxx-xxx</p>
+        <b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b>
+        <a href="Suporte.html" class="ajuda">PRECISO DE AJUDA</a>
+    </footer>
+</body>
+</html>

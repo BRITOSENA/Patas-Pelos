@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAÇÕES PARA ROEDORES | Patas & Pelos</title>
+    <link rel="stylesheet" href="RacoesProdutos.css">
+    <script src="RacoesProdutos.js" defer></script>
+</head>
+<body>
+    <nav class="nav">
+        <a href="INDEX.HTML" class="logo-link"><img src="IMG/LOGO.png" alt="Patas & Pelos" class="LOGO"></a>
+        <ul class="nav-list">
+            <li><a href="INDEX.HTML">INÍCIO</a></li>
+            <li><a href="Rações.html">RAÇÕES</a></li>
+            <li><a href="#PRODUTOS">PRODUTOS</a></li>
+            <li><a href="#CARRINHO">PEDIDO <span id="contador-carrinho" class="contador">0</span></a></li>
+        </ul>
+    </nav>
+
+    <header class="PRINCIPAL">
+        <img src="IMG/Rações_principal.jpg" alt="Banner da seção de rações Patas & Pelos">
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <span>ALIMENTAÇÃO PARA PEQUENOS PETS</span>
+            <h1>RAÇÕES PARA ROEDORES</h1>
+            <p>Hamsters e porquinhos-da-índia possuem necessidades alimentares diferentes. Escolha produtos próprios para a espécie.</p>
+            <a href="#PRODUTOS" class="botao">CONHECER AS DUAS OPÇÕES</a>
+        </section>
+
+        <section class="navegacao-tipos" aria-label="Outros tipos de ração">
+            <a href="Cãesraçoes.html">CÃES</a>
+            <a href="gatosraçoes.html">GATOS</a>
+            <a href="roedoresraçoes.html">ROEDORES</a>
+            <a href="peixesraçoes.html">PEIXES</a>
+            <a href="passarosraçoes.html">AVES</a>
+        </section>
+
+        <section class="catalogo" id="PRODUTOS" aria-label="Opções de alimentação para Roedores">
+            <div class="titulo-catalogo">
+                <span>CONHEÇA AS OPÇÕES</span>
+                <h2>ESCOLHA A RAÇÃO IDEAL</h2>
+                <p>Veja as características das duas opções e adicione ao seu pedido.</p>
+            </div>
+            <article class="produto" id="produto-1">
+                <div class="foto">
+                    <img src="IMG/Ração para roedores.jpg" alt="Ilustração da categoria de rações para roedores" loading="lazy">
+                </div>
+                <div class="conteudo">
+                    <span class="numero">01 / ALIMENTAÇÃO PARA PEQUENOS PETS</span>
+                    <h3>Ração para hamsters</h3>
+                    <strong class="subtitulo">Alimentação específica</strong>
+                    <p>Mistura ou alimento balanceado desenvolvido para hamsters, respeitando seus hábitos alimentares. A dieta deve incluir variedade e orientações apropriadas para a espécie.</p>
+                    <p class="indicacao">Indicada para hamsters.</p>
+                    <div class="compra">
+                        <div class="valor">
+                            <small>Preço de exemplo</small>
+                            <strong data-preco="hamster">—</strong>
+                        </div>
+                        <button class="botao adicionar" type="button" data-produto="hamster">Adicionar ao carrinho</button>
+                    </div>
+                </div>
+            </article>
+            <article class="produto" id="produto-2">
+                <div class="foto">
+                    <img src="IMG/Ração para roedores.jpg" alt="Ilustração da categoria de rações para roedores" loading="lazy">
+                </div>
+                <div class="conteudo">
+                    <span class="numero">02 / ALIMENTAÇÃO PARA PEQUENOS PETS</span>
+                    <h3>Ração para porquinhos-da-índia</h3>
+                    <strong class="subtitulo">Fibras e vitamina C</strong>
+                    <p>Alimento próprio para porquinhos-da-índia, que necessitam de vitamina C na dieta. O feno de boa qualidade deve ser oferecido à vontade e é parte fundamental da alimentação.</p>
+                    <p class="indicacao">Indicada para porquinhos-da-índia.</p>
+                    <div class="compra">
+                        <div class="valor">
+                            <small>Preço de exemplo</small>
+                            <strong data-preco="porquinho">—</strong>
+                        </div>
+                        <button class="botao adicionar" type="button" data-produto="porquinho">Adicionar ao carrinho</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="carrinho" id="CARRINHO">
+            <div class="cabecalho-carrinho">
+                <div>
+                    <span>SUAS ESCOLHAS</span>
+                    <h2>MEU CARRINHO</h2>
+                    <p>O carrinho é compartilhado entre as cinco páginas de rações.</p>
+                </div>
+                <span class="etiqueta">Valores ilustrativos</span>
+            </div>
+            <div id="itens-carrinho" class="itens-carrinho" aria-live="polite"></div>
+            <div class="resumo-pedido">
+                <div>
+                    <span>Total dos produtos</span>
+                    <strong id="total-pedido">R$ 0,00</strong>
+                </div>
+                <small>Frete e disponibilidade devem ser confirmados com a loja.</small>
+                <div class="acoes-pedido">
+                    <button type="button" class="botao" id="finalizar-whatsapp">SOLICITAR PEDIDO PELO WHATSAPP</button>
+                    <button type="button" class="botao secundario" id="copiar-pedido">COPIAR PEDIDO</button>
+                </div>
+                <p id="mensagem-status" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="informacao">
+            <h2>ALIMENTAÇÃO É CUIDADO!</h2>
+            <p>Escolha alimentos adequados à espécie e à fase de vida do seu pet. As opções e preços desta demonstração devem ser substituídos pelos produtos realmente comercializados. Para orientações específicas, consulte um médico-veterinário.</p>
+        </section>
+    </main>
+
+    <footer id="SUPORTE">
+        <p class="CNPJ">CNPJ: xxxx-xxxxx-xxx</p>
+        <b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b>
+        <a href="Suporte.html" class="ajuda">PRECISO DE AJUDA</a>
+    </footer>
+</body>
+</html>

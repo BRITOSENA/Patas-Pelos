@@ -1,141 +1,88 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Remédios | Patas & Pelos</title>
-    <link rel="stylesheet" href="Remedio.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remédios e cuidados | Patas & Pelos</title>
+  <link rel="stylesheet" href="Loja.css">
+  <script src="Loja.js" defer></script>
 </head>
-
 <body>
-
-    <nav class="nav">
-        <a href="INDEX.HTML">
-            <img src="IMG/LOGO.png" alt="Logo Patas & Pelos" class="LOGO">
-        </a>
-
-        <ul class="nav-list">
-            <li><a href="INDEX.HTML"><b>INÍCIO</b></a></li>
-            <li><a href="#SOBRE"><b>SOBRE</b></a></li>
-            <li><a href="cadastro.html"><b>CADASTRO</b></a></li>
-            <li><a href="#SUPORTE"><b>SUPORTE</b></a></li>
-        </ul>
-    </nav>
-
-    <header class="PRINCIPAL">
-        <img src="IMG/inicioremedios.png" alt="Banner da página de remédios">
-    </header>
-
-    <main>
-
-        <section class="apresentacao" id="SOBRE">
-            <span>CUIDADO E PROTEÇÃO</span>
-            <h1>REMÉDIOS E SUPLEMENTOS</h1>
-            <p>
-                Aqui você encontra opções de produtos para auxiliar
-                nos cuidados com a saúde e o bem-estar do seu pet.
-                Organizamos os itens por nome para facilitar sua visualização.
-            </p>
-        </section>
-
-        <section class="catalogo">
-
-            <article class="produto">
-                <div class="foto">
-                    <img src="IMG/REMEDIO PARA pet.jpg" alt="Canex Original">
-                </div>
-
-                <div class="conteudo">
-                    <span class="numero">01 / PRODUTO</span>
-                    <h2>CANEX ORIGINAL</h2>
-
-                    <p>
-                        Os antiparasitários são produtos utilizados para auxiliar
-                        no controle e combate de parasitas que podem afetar os animais,
-                        como alguns tipos de vermes. Esses parasitas podem causar
-                        desconforto, alterações digestivas e prejudicar o aproveitamento
-                        dos nutrientes.
-                    </p>
-
-                    <p>
-                        O tratamento adequado ajuda a manter o pet protegido e contribui
-                        para sua saúde e bem-estar. A indicação do produto deve considerar
-                        a espécie, idade e peso do animal.
-                    </p>
-                </div>
-            </article>
-
-            <article class="produto">
-                <div class="foto">
-                    <img src="IMG/suplemento para pets.jpg" alt="Suplemento">
-                </div>
-
-                <div class="conteudo">
-                    <span class="numero">02 / PRODUTO</span>
-                    <h2>SUPLEMENTO</h2>
-
-                    <p>
-                        Os suplementos vitamínicos e minerais fornecem nutrientes
-                        que podem auxiliar na manutenção das funções normais do
-                        organismo do pet.
-                    </p>
-
-                    <p>
-                        Dependendo da formulação, podem contribuir para a manutenção
-                        da saúde geral, disposição, pele, pelos e outras funções
-                        nutricionais. Eles não substituem uma alimentação equilibrada
-                        e devem ser escolhidos de acordo com as necessidades específicas
-                        do animal.
-                    </p>
-                </div>
-            </article>
-
-            <article class="produto">
-                <div class="foto">
-                    <img src="IMG/remedio para pets.jpg" alt="Vetiolate">
-                </div>
-
-                <div class="conteudo">
-                    <span class="numero">03 / PRODUTO</span>
-                    <h2>VETIOLATE</h2>
-
-                    <p>
-                        Os antissépticos veterinários são utilizados principalmente
-                        na higienização e nos cuidados externos da pele. Eles ajudam
-                        a reduzir a presença de microrganismos na região tratada e
-                        podem fazer parte dos cuidados de higiene e proteção da pele
-                        do animal.
-                    </p>
-
-                    <p>
-                        O produto deve ser utilizado somente conforme as indicações
-                        do fabricante, especialmente porque diferentes espécies podem
-                        ter necessidades e sensibilidades diferentes.
-                    </p>
-                </div>
-            </article>
-
-        </section>
-
-        <section class="informacao">
-            <h2>SAÚDE É CUIDADO</h2>
-            <p>
-                Cuidar da saúde do seu pet é essencial para garantir mais qualidade
-                de vida, disposição e bem-estar. O uso correto de produtos veterinários
-                pode auxiliar na rotina de cuidados, sempre respeitando as necessidades
-                de cada animal.
-            </p>
-        </section>
-
-    </main>
-
-    <footer id="SUPORTE">
-        <p class="CNPJ">CNPJ: xxxx-xxxxx-xxx</p>
-        <b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b>
-        <a href="cvira.html"><b class="ajuda">PRECISO DE AJUDA</b></a>
-    </footer>
-
+<nav class="nav">
+  <a href="INDEX.HTML"><img src="IMG/LOGO.png" alt="Patas & Pelos" class="LOGO"></a>
+  <ul class="nav-list">
+    <li><a href="INDEX.HTML">INÍCIO</a></li>
+    <li><a href="Rações.html">RAÇÕES</a></li>
+    <li><a href="Remedios.html">REMÉDIOS</a></li>
+    <li><a href="Banhos.html">BANHOS</a></li>
+    <li><a href="Tosa.html">TOSA</a></li>
+    <li><a href="Hotel.html">HOTEL</a></li>
+    <li><a href="Suporte.html">SUPORTE</a></li>
+    <li><a href="#CARRINHO">PEDIDO <span id="contador-carrinho" class="contador">0</span></a></li>
+  </ul>
+</nav>
+<header class="PRINCIPAL"><img src="IMG/inicioremedios.png" alt="Remédios e cuidados"></header>
+<main>
+<section class="apresentacao" id="SOBRE"><span>SAÚDE E BEM-ESTAR</span><h1>CUIDADOS E PRODUTOS VETERINÁRIOS</h1><p>Conheça produtos relacionados aos cuidados com seu pet. Os preços apresentados são apenas exemplos e precisam ser confirmados conforme a apresentação do produto. Esta página permite solicitar informações de disponibilidade e orientação; não vende medicamentos nem substitui atendimento veterinário.</p><a href="#PRODUTOS" class="botao">CONHECER AS OPÇÕES</a></section><section class="catalogo" id="PRODUTOS"><div class="titulo-catalogo"><span>EM ORDEM ALFABÉTICA</span><h2>CONHEÇA OS PRODUTOS</h2><p>Preços ilustrativos: confira a embalagem, o valor real, a disponibilidade e as exigências de receita com profissionais habilitados.</p></div><article class="produto">
+  <div class="foto"><img src="IMG/REMEDIO PARA pet.jpg" alt="CANEX ORIGINAL" loading="lazy"></div>
+  <div class="conteudo">
+    <span class="numero">01 / CUIDADOS VETERINÁRIOS</span><h3>CANEX ORIGINAL</h3>
+    <p>Produtos antiparasitários exigem indicação adequada à espécie, peso, idade e situação do animal. Consulte um médico-veterinário antes de utilizar.</p>
+    
+    <div class="compra"><div class="valor"><small>Preço ilustrativo por embalagem</small><strong data-preco="med-canex">R$ 24,90 </strong></div>
+      <button class="botao adicionar" type="button" data-produto="med-canex">CONSULTAR DISPONIBILIDADE</button>
+    </div>
+  </div>
+</article><article class="produto">
+  <div class="foto"><img src="IMG/suplemento para pets.jpg" alt="SUPLEMENTO" loading="lazy"></div>
+  <div class="conteudo">
+    <span class="numero">02 / NUTRIÇÃO E SUPLEMENTAÇÃO</span><h3>SUPLEMENTO</h3>
+    <p>Suplementos só devem ser selecionados quando apropriados às necessidades individuais. Eles não substituem uma alimentação equilibrada.</p>
+    
+    <div class="compra"><div class="valor"><small>Preço ilustrativo por embalagem</small><strong data-preco="med-suplemento">R$ 32,90</strong></div>
+      <button class="botao adicionar" type="button" data-produto="med-suplemento">CONSULTAR DISPONIBILIDADE</button>
+    </div>
+  </div>
+</article><article class="produto">
+  <div class="foto"><img src="IMG/remedio para pets.jpg" alt="VETIOLATE" loading="lazy"></div>
+  <div class="conteudo">
+    <span class="numero">03 / HIGIENE E CUIDADOS EXTERNOS</span><h3>VETIOLATE</h3>
+    <p>Antissépticos veterinários podem exigir cuidados específicos, porque diferentes espécies possuem sensibilidades distintas. Utilize somente com orientação apropriada.</p>
+    
+    <div class="compra"><div class="valor"><small>Preço ilustrativo por embalagem</small><strong data-preco="med-vetiolate">R$ 19,90 </strong></div>
+      <button class="botao adicionar" type="button" data-produto="med-vetiolate">CONSULTAR DISPONIBILIDADE</button>
+    </div>
+  </div>
+</article></section>
+<section class="carrinho" id="CARRINHO">
+  <div class="cabecalho-carrinho">
+    <div><span>SUAS ESCOLHAS</span><h2>MEU CARRINHO</h2>
+      <p>Adicione rações e serviços ao pedido ou solicite informações sobre produtos veterinários.</p></div>
+    <span class="etiqueta">Solicitação, não pagamento</span>
+  </div>
+  <div id="itens-carrinho" class="itens-carrinho" aria-live="polite"></div>
+  <div class="dados-solicitacao">
+    <div><label for="nome-cliente">Nome (opcional)</label><input id="nome-cliente" type="text" maxlength="80" placeholder="Como devemos chamar você?"></div>
+    <div><label for="data-preferida">Data desejada para serviços (opcional)</label><input id="data-preferida" type="date"></div>
+    <div class="campo-notas"><label for="observacoes">Informações sobre seu pet ou pedido (opcional)</label><textarea id="observacoes" maxlength="600" rows="3" placeholder="Ex.: espécie, porte do pet, duração desejada do hotel..."></textarea></div>
+  </div>
+  <div class="resumo-pedido">
+    <div><span>Total estimado (rações + serviços)</span><strong id="total-pedido">R$ 0,00</strong></div>
+    <small>Valores ilustrativos das rações e preços iniciais sugeridos dos serviços. Banho e tosa podem variar conforme porte e pelagem; hotel varia conforme período e condições. Os preços mostrados para produtos veterinários são ilustrativos, precisam de confirmação e não entram no total. Nenhuma compra, pagamento ou reserva é confirmada automaticamente.</small>
+    <div class="acoes-pedido">
+      <button type="button" class="botao" id="finalizar-whatsapp">SOLICITAR PELO WHATSAPP</button>
+      <button type="button" class="botao secundario" id="copiar-pedido">COPIAR SOLICITAÇÃO</button>
+      <button type="button" class="botao secundario" id="limpar-carrinho">LIMPAR CARRINHO</button>
+    </div>
+    <p id="mensagem-status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<section class="informacao"><h2>CARINHO EM CADA DETALHE!</h2><p>Solicite informações sobre os produtos e serviços, e nossa equipe poderá confirmar opções, disponibilidade e valores. Esta página não realiza cobranças ou confirma reservas automaticamente.</p></section>
+</main>
+<footer id="SUPORTE">
+  <p class="CNPJ">CNPJ: xxxx-xxxxx-xxx</p>
+  <b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b>
+  <a href="Suporte.html" class="ajuda">PRECISO DE AJUDA</a>
+</footer>
 </body>
-
 </html>

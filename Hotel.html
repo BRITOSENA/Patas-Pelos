@@ -1,177 +1,78 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hotel de Pets | Patas & Pelos</title>
-    <link rel="stylesheet" href="Hotel.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel de pets | Patas & Pelos</title>
+  <link rel="stylesheet" href="Loja.css">
+  <script src="Loja.js" defer></script>
 </head>
-
 <body>
-
-    <nav class="nav">
-
-        <a href="INDEX.HTML">
-            <img src="IMG/LOGO.png" alt="Patas & Pelos" class="LOGO">
-        </a>
-
-        <ul class="nav-list">
-            <li><a href="INDEX.HTML">INÍCIO</a></li>
-            <li><a href="#SOBRE">SOBRE</a></li>
-            <li><a href="cadastro.html">CADASTRO</a></li>
-            <li><a href="#SUPORTE">SUPORTE</a></li>
-        </ul>
-
-    </nav>
-
-    <header class="PRINCIPAL">
-        <img src="IMG/HOTEL.png" alt="Hotel de Pets Patas & Pelos">
-    </header>
-
-    <main>
-
-        <section class="apresentacao" id="SOBRE">
-
-            <span>CONFORTO, CARINHO E DIVERSÃO</span>
-
-            <h1>UM SEGUNDO LAR PARA SEU PET!</h1>
-
-            <p>
-                Na Patas & Pelos, sabemos que seu pet faz parte
-                da família e merece todo o carinho e atenção,
-                mesmo quando você precisa se ausentar.
-
-                Nosso hotelzinho foi pensado para proporcionar
-                momentos de conforto, tranquilidade e diversão,
-                oferecendo um ambiente acolhedor para seu
-                melhor amigo.
-            </p>
-
-        </section>
-
-        <div class="servicos">
-
-            <section class="bloco">
-
-                <div class="foto">
-                    <img src="IMG/HOTEL.png"
-                         alt="Ambiente do hotel para pets"
-                         loading="lazy">
-                </div>
-
-                <div class="conteudo">
-
-                    <span class="numero">01 / CONFORTO E CARINHO</span>
-
-                    <h2>UM LAR LONGE DE CASA</h2>
-
-                    <p>
-                        Sabemos como é importante encontrar
-                        um lugar acolhedor para seu pet
-                        quando você precisa viajar ou
-                        passar algum tempo fora de casa.
-                    </p>
-
-                    <p>
-                        Na Patas & Pelos, buscamos oferecer
-                        um ambiente confortável e agradável,
-                        onde os animais possam descansar,
-                        receber atenção e aproveitar
-                        sua estadia com tranquilidade.
-                    </p>
-
-                    <p>
-                        Cada pet possui uma personalidade
-                        e necessidades diferentes.
-                        Por isso, valorizamos os cuidados
-                        individuais, respeitando seus hábitos,
-                        sua alimentação e seu bem-estar.
-                    </p>
-
-                </div>
-
-            </section>
-
-            <section class="bloco">
-
-                <div class="foto">
-                    <img src="IMG/HOTEL.png"
-                         alt="Diversão e bem-estar dos pets"
-                         loading="lazy">
-                </div>
-
-                <div class="conteudo">
-
-                    <span class="numero">02 / DIVERSÃO E BEM-ESTAR</span>
-
-                    <h2>MOMENTOS DE ALEGRIA E DIVERSÃO</h2>
-
-                    <p>
-                        Mais do que um lugar para descansar,
-                        um bom hotel para pets deve proporcionar
-                        momentos de diversão, interação
-                        e atividades adequadas a cada animal.
-                    </p>
-
-                    <p>
-                        As brincadeiras e os momentos de
-                        recreação ajudam a estimular o corpo
-                        e a mente, contribuindo para
-                        uma estadia mais agradável.
-                    </p>
-
-                    <p>
-                        Também é importante respeitar
-                        os períodos de descanso e o
-                        temperamento de cada pet,
-                        proporcionando uma experiência
-                        equilibrada entre diversão,
-                        tranquilidade e cuidado.
-                    </p>
-
-                </div>
-
-            </section>
-
-        </div>
-
-        <section class="informacao">
-
-            <h2>SEU PET MERECE UMA ESTADIA ESPECIAL!</h2>
-
-            <p>
-                Na Patas & Pelos, acreditamos que carinho,
-                atenção e respeito fazem toda a diferença
-                no cuidado com os animais.
-
-                Nosso objetivo é proporcionar uma experiência
-                acolhedora, valorizando o conforto,
-                a segurança e o bem-estar de cada pet.
-
-                Porque seu melhor amigo merece se sentir
-                bem cuidado mesmo longe de casa!
-            </p>
-
-        </section>
-
-    </main>
-
-    <footer id="SUPORTE">
-
-        <p class="CNPJ">
-            CNPJ: xxxx-xxxxx-xxx
-        </p>
-
-        <b class="TELEFONE">
-            TELEFONE: xxxxx-xxxxxx
-        </b>
-
-        <a href="cvira.html">
-            <b class="ajuda">PRECISO DE AJUDA</b>
-        </a>
-
-    </footer>
-
+<nav class="nav">
+  <a href="INDEX.HTML"><img src="IMG/LOGO.png" alt="Patas & Pelos" class="LOGO"></a>
+  <ul class="nav-list">
+    <li><a href="INDEX.HTML">INÍCIO</a></li>
+    <li><a href="Rações.html">RAÇÕES</a></li>
+    <li><a href="Remedios.html">REMÉDIOS</a></li>
+    <li><a href="Banhos.html">BANHOS</a></li>
+    <li><a href="Tosa.html">TOSA</a></li>
+    <li><a href="Hotel.html">HOTEL</a></li>
+    <li><a href="Suporte.html">SUPORTE</a></li>
+    <li><a href="#CARRINHO">PEDIDO <span id="contador-carrinho" class="contador">0</span></a></li>
+  </ul>
+</nav>
+<header class="PRINCIPAL"><img src="IMG/HOTEL.png" alt="Hotel de pets"></header>
+<main>
+<section class="apresentacao" id="SOBRE"><span>DESCANSO E BEM-ESTAR</span><h1>UM SEGUNDO LAR PARA SEU PET</h1><p>Para períodos curtos ou mais longos, conheça opções de hospedagem e solicite informações sobre rotina, requisitos e segurança.</p><a href="#PRODUTOS" class="botao">CONHECER AS OPÇÕES</a></section><section class="catalogo" id="PRODUTOS"><div class="titulo-catalogo"><span>CONHEÇA AS POSSIBILIDADES</span><h2>HOTEL DE PETS</h2><p>Preços promocionais iniciais sugeridos para pets de pequeno porte. Consulte disponibilidade e valores finais com a equipe.</p></div><article class="produto">
+  <div class="foto"><img src="IMG/HOTEL.png" alt="ESTADIA POR DIÁRIA" loading="lazy"></div>
+  <div class="conteudo">
+    <span class="numero">01 / HOSPEDAGEM</span><h3>ESTADIA POR DIÁRIA</h3>
+    <p>Solicite informações sobre uma diária de hospedagem, alimentação, rotina e condições de acomodação do seu pet.</p>
+    
+    <div class="compra"><div class="valor"><small>A partir de • por diária</small><strong data-preco="serv-hotel-diaria">—</strong></div>
+      <button class="botao adicionar" type="button" data-produto="serv-hotel-diaria">ADICIONAR DIÁRIA AO PEDIDO</button>
+    </div>
+  </div>
+</article><article class="produto">
+  <div class="foto"><img src="IMG/HOTEL.png" alt="HOSPEDAGEM PROLONGADA" loading="lazy"></div>
+  <div class="conteudo">
+    <span class="numero">02 / ESTADIAS MAIS LONGAS</span><h3>HOSPEDAGEM PROLONGADA</h3>
+    <p>Tarifa por diária sugerida para hospedagem prolongada. A quantidade escolhida no carrinho representa o número de diárias; confirme a duração mínima e as datas com a loja.</p>
+    
+    <div class="compra"><div class="valor"><small>A partir de • por diária</small><strong data-preco="serv-hotel-prolongado">—</strong></div>
+      <button class="botao adicionar" type="button" data-produto="serv-hotel-prolongado">ADICIONAR DIÁRIA AO PEDIDO</button>
+    </div>
+  </div>
+</article></section>
+<section class="carrinho" id="CARRINHO">
+  <div class="cabecalho-carrinho">
+    <div><span>SUAS ESCOLHAS</span><h2>MEU CARRINHO</h2>
+      <p>Adicione rações e serviços ao pedido ou solicite informações sobre produtos veterinários.</p></div>
+    <span class="etiqueta">Solicitação, não pagamento</span>
+  </div>
+  <div id="itens-carrinho" class="itens-carrinho" aria-live="polite"></div>
+  <div class="dados-solicitacao">
+    <div><label for="nome-cliente">Nome (opcional)</label><input id="nome-cliente" type="text" maxlength="80" placeholder="Como devemos chamar você?"></div>
+    <div><label for="data-preferida">Data desejada para serviços (opcional)</label><input id="data-preferida" type="date"></div>
+    <div class="campo-notas"><label for="observacoes">Informações sobre seu pet ou pedido (opcional)</label><textarea id="observacoes" maxlength="600" rows="3" placeholder="Ex.: espécie, porte do pet, duração desejada do hotel..."></textarea></div>
+  </div>
+  <div class="resumo-pedido">
+    <div><span>Total estimado (rações + serviços)</span><strong id="total-pedido">R$ 0,00</strong></div>
+    <small>Valores ilustrativos das rações e preços iniciais sugeridos dos serviços. Banho e tosa podem variar conforme porte e pelagem; hotel varia conforme período e condições. Produtos veterinários permanecem sob consulta e não entram no total. Nenhuma compra, pagamento ou reserva é confirmada automaticamente.</small>
+    <div class="acoes-pedido">
+      <button type="button" class="botao" id="finalizar-whatsapp">SOLICITAR PELO WHATSAPP</button>
+      <button type="button" class="botao secundario" id="copiar-pedido">COPIAR SOLICITAÇÃO</button>
+      <button type="button" class="botao secundario" id="limpar-carrinho">LIMPAR CARRINHO</button>
+    </div>
+    <p id="mensagem-status" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<section class="informacao"><h2>CARINHO EM CADA DETALHE!</h2><p>Solicite informações sobre os produtos e serviços, e nossa equipe poderá confirmar opções, disponibilidade e valores. Esta página não realiza cobranças ou confirma reservas automaticamente.</p></section>
+</main>
+<footer id="SUPORTE">
+  <p class="CNPJ">CNPJ: xxxx-xxxxx-xxx</p>
+  <b class="TELEFONE">TELEFONE: xxxxx-xxxxxx</b>
+  <a href="Suporte.html" class="ajuda">PRECISO DE AJUDA</a>
+</footer>
 </body>
 </html>
