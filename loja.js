@@ -29,7 +29,6 @@ const PRODUTOS = {
 };
 
 document.addEventListener("DOMContentLoaded", function () {
-
   const itensContainer = document.getElementById("itens-carrinho");
   const totalElemento = document.getElementById("total-pedido");
   const contadorElemento = document.getElementById("contador-carrinho");
@@ -39,40 +38,27 @@ document.addEventListener("DOMContentLoaded", function () {
   const botaoLimpar = document.getElementById("limpar-carrinho");
 
   const moeda = valor => valor.toLocaleString("pt-BR", {
-    style: "currency",
-    currency: "BRL"
+    style: "currency", currency: "BRL"
   });
 
   const avisar = mensagem => {
-    if (statusElemento) {
-      statusElemento.textContent = mensagem;
-    }
+    if (statusElemento) statusElemento.textContent = mensagem;
   };
 
   function carregarCarrinho() {
     try {
-      const salvo = JSON.parse(
-        localStorage.getItem(CHAVE_CARRINHO) || "{}"
-      );
-
-      if (!salvo || typeof salvo !== "object" || Array.isArray(salvo)) {
-        return {};
-      }
+      const salvo = JSON.parse(localStorage.getItem(CHAVE_CARRINHO) || "{}");
+      if (!salvo || typeof salvo !== "object" || Array.isArray(salvo)) return {};
 
       const validos = {};
 
       for (const [id, quantidade] of Object.entries(salvo)) {
-        if (
-          PRODUTOS[id] &&
-          Number.isInteger(quantidade) &&
-          quantidade > 0
-        ) {
+        if (PRODUTOS[id] && Number.isInteger(quantidade) && quantidade > 0) {
           validos[id] = Math.min(quantidade, 99);
         }
       }
 
       return validos;
-
     } catch (erro) {
       return {};
     }
@@ -82,27 +68,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function salvarCarrinho() {
     try {
-      localStorage.setItem(
-        CHAVE_CARRINHO,
-        JSON.stringify(carrinho)
-      );
+      localStorage.setItem(CHAVE_CARRINHO, JSON.stringify(carrinho));
     } catch (erro) {
-      avisar(
-        "Não foi possível salvar o carrinho. Para manter os itens, deixe esta página aberta."
-      );
+      avisar("Não foi possível salvar o carrinho. Para manter os itens, deixe esta página aberta.");
     }
   }
 
   function criar(tag, classe, texto) {
     const elemento = document.createElement(tag);
 
-    if (classe) {
-      elemento.className = classe;
-    }
-
-    if (texto !== undefined) {
-      elemento.textContent = texto;
-    }
+    if (classe) elemento.className = classe;
+    if (texto !== undefined) elemento.textContent = texto;
 
     return elemento;
   }
@@ -111,11 +87,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!PRODUTOS[id]) return;
 
     const atual = carrinho[id] || 0;
-
-    const quantidade = Math.max(
-      0,
-      Math.min(99, atual + diferenca)
-    );
+    const quantidade = Math.max(0, Math.min(99, atual + diferenca));
 
     if (quantidade === 0) {
       delete carrinho[id];
@@ -128,28 +100,22 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function atualizarCarrinho() {
-
     for (const elemento of document.querySelectorAll("[data-preco]")) {
       const produto = PRODUTOS[elemento.dataset.preco];
 
       elemento.textContent = !produto
         ? "Produto indisponível"
-        : produto.tipo === "orientacao" &&
-          typeof produto.precoReferencia === "number"
-          ? moeda(produto.precoReferencia) + " (exemplo)"
+        : produto.tipo === "orientacao" && typeof produto.precoReferencia === "number"
+          ? moeda(produto.precoReferencia)
           : produto.preco === null
             ? "Preço a confirmar"
-            : moeda(produto.preco) +
-              (produto.unidade ? " / " + produto.unidade : "");
+            : moeda(produto.preco) + (produto.unidade ? " / " + produto.unidade : "");
     }
 
-    const itens = Object.entries(carrinho).filter(
-      ([id]) => PRODUTOS[id]
-    );
+    const itens = Object.entries(carrinho).filter(([id]) => PRODUTOS[id]);
 
     const quantidadeTotal = itens.reduce(
-      (soma, [, quantidade]) => soma + quantidade,
-      0
+      (soma, [, quantidade]) => soma + quantidade, 0
     );
 
     if (contadorElemento) {
@@ -173,16 +139,13 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     for (const [id, quantidade] of itens) {
-
       const produto = PRODUTOS[id];
 
       const calculado = produto.preco === null
         ? null
         : produto.preco * quantidade;
 
-      if (calculado !== null) {
-        subtotal += calculado;
-      }
+      if (calculado !== null) subtotal += calculado;
 
       const linha = criar("div", "linha-item");
       const detalhes = criar("div", "detalhes-item");
@@ -193,20 +156,13 @@ document.addEventListener("DOMContentLoaded", function () {
         criar(
           "small",
           "",
-          produto.tipo === "orientacao" &&
-          typeof produto.precoReferencia === "number"
-            ? "Valor ilustrativo: " +
-              moeda(produto.precoReferencia) +
-              ". Confirme o preço e a apresentação com a loja."
+          produto.tipo === "orientacao" && typeof produto.precoReferencia === "number"
+            ? "Valor ilustrativo: " + moeda(produto.precoReferencia) + ". Confirme o preço e a apresentação com a loja."
             : calculado === null
               ? "Valor a confirmar com a loja"
               : moeda(produto.preco) +
-                (produto.unidade
-                  ? " por " + produto.unidade
-                  : " por unidade") +
-                (produto.tipo === "servico"
-                  ? " (valor inicial sugerido)"
-                  : " (preço de exemplo)")
+                (produto.unidade ? " por " + produto.unidade : " por unidade") +
+                (produto.tipo === "servico" ? " (valor inicial sugerido)" : " (preço de exemplo)")
         )
       );
 
@@ -214,34 +170,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
       const menos = criar("button", "", "−");
       menos.type = "button";
-
-      menos.setAttribute(
-        "aria-label",
-        "Diminuir " + produto.nome
-      );
-
-      menos.addEventListener("click", () => {
-        alterarQuantidade(id, -1);
-      });
+      menos.setAttribute("aria-label", "Diminuir " + produto.nome);
+      menos.addEventListener("click", () => alterarQuantidade(id, -1));
 
       const mais = criar("button", "", "+");
       mais.type = "button";
-
-      mais.setAttribute(
-        "aria-label",
-        "Aumentar " + produto.nome
-      );
-
-      mais.addEventListener("click", () => {
-        alterarQuantidade(id, 1);
-      });
+      mais.setAttribute("aria-label", "Aumentar " + produto.nome);
+      mais.addEventListener("click", () => alterarQuantidade(id, 1));
 
       const remover = criar("button", "remover", "Remover");
       remover.type = "button";
-
-      remover.addEventListener("click", () => {
-        alterarQuantidade(id, -quantidade);
-      });
+      remover.addEventListener("click", () => alterarQuantidade(id, -quantidade));
 
       controles.append(
         menos,
@@ -267,25 +206,13 @@ document.addEventListener("DOMContentLoaded", function () {
       itensContainer.appendChild(linha);
     }
 
-    if (totalElemento) {
-      totalElemento.textContent = moeda(subtotal);
-    }
-
-    if (botaoWhatsapp) {
-      botaoWhatsapp.disabled = itens.length === 0;
-    }
-
-    if (botaoCopiar) {
-      botaoCopiar.disabled = itens.length === 0;
-    }
-
-    if (botaoLimpar) {
-      botaoLimpar.disabled = itens.length === 0;
-    }
+    if (totalElemento) totalElemento.textContent = moeda(subtotal);
+    if (botaoWhatsapp) botaoWhatsapp.disabled = itens.length === 0;
+    if (botaoCopiar) botaoCopiar.disabled = itens.length === 0;
+    if (botaoLimpar) botaoLimpar.disabled = itens.length === 0;
   }
 
   function mensagemPedido() {
-
     const linhas = [
       "Olá, Patas & Pelos! Gostaria de solicitar informações sobre estes itens:",
       ""
@@ -297,21 +224,16 @@ document.addEventListener("DOMContentLoaded", function () {
     let precisaOrientacao = false;
 
     for (const [id, quantidade] of Object.entries(carrinho)) {
-
       const produto = PRODUTOS[id];
-
       if (!produto) continue;
 
       if (produto.preco === null) {
-
         linhas.push(
           quantidade + "x " + produto.nome + " — " +
           (
             produto.tipo === "orientacao" &&
             typeof produto.precoReferencia === "number"
-              ? "referência ilustrativa: " +
-                moeda(produto.precoReferencia) +
-                " cada, confirmar com a loja"
+              ? "referência ilustrativa: " + moeda(produto.precoReferencia) + " cada, confirmar com a loja"
               : "preço a confirmar"
           )
         );
@@ -323,22 +245,17 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
       } else {
-
         const valor = quantidade * produto.preco;
-
         subtotal += valor;
 
         const obsPreco = produto.tipo === "servico"
           ? "valor inicial sugerido, a confirmar"
           : "preço de exemplo";
 
-        if (produto.tipo === "servico") {
-          incluiServico = true;
-        }
+        if (produto.tipo === "servico") incluiServico = true;
 
         linhas.push(
-          quantidade + "x " +
-          produto.nome + " — " +
+          quantidade + "x " + produto.nome + " — " +
           moeda(valor) + " (" + obsPreco + ")"
         );
       }
@@ -348,9 +265,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const data = document.getElementById("data-preferida")?.value;
     const obs = document.getElementById("observacoes")?.value.trim();
 
-    if (nome) {
-      linhas.push("", "Nome: " + nome);
-    }
+    if (nome) linhas.push("", "Nome: " + nome);
 
     if (data) {
       linhas.push(
@@ -359,9 +274,7 @@ document.addEventListener("DOMContentLoaded", function () {
       );
     }
 
-    if (obs) {
-      linhas.push("Observações: " + obs);
-    }
+    if (obs) linhas.push("Observações: " + obs);
 
     linhas.push(
       "",
@@ -394,19 +307,14 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   document.addEventListener("click", function (evento) {
-
-    const botao = evento.target.closest(
-      ".adicionar[data-produto]"
-    );
+    const botao = evento.target.closest(".adicionar[data-produto]");
 
     if (!botao) return;
 
     const id = botao.dataset.produto;
 
     if (!PRODUTOS[id]) {
-      avisar(
-        "Este item não está cadastrado. Confira o data-produto do botão."
-      );
+      avisar("Este item não está cadastrado. Confira o data-produto do botão.");
       return;
     }
 
@@ -427,7 +335,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   botaoWhatsapp?.addEventListener("click", function () {
-
     if (Object.keys(carrinho).length === 0) return;
 
     const numero = NUMERO_WHATSAPP.replace(/\D/g, "");
@@ -442,11 +349,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const url = "https://wa.me/" + numero +
       "?text=" + encodeURIComponent(mensagemPedido());
 
-    window.open(
-      url,
-      "_blank",
-      "noopener,noreferrer"
-    );
+    window.open(url, "_blank", "noopener,noreferrer");
 
     avisar(
       "Abra o WhatsApp e envie a mensagem. A loja ainda precisará confirmar seu pedido."
@@ -454,14 +357,10 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   async function copiarTexto(texto, callback) {
-
     try {
-
       await navigator.clipboard.writeText(texto);
       callback(true);
-
     } catch (erro) {
-
       const area = document.createElement("textarea");
 
       area.value = texto;
@@ -474,13 +373,11 @@ document.addEventListener("DOMContentLoaded", function () {
       const ok = document.execCommand("copy");
 
       area.remove();
-
       callback(Boolean(ok));
     }
   }
 
   botaoCopiar?.addEventListener("click", function () {
-
     if (Object.keys(carrinho).length === 0) return;
 
     copiarTexto(
@@ -494,7 +391,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   botaoLimpar?.addEventListener("click", function () {
-
     carrinho = {};
 
     salvarCarrinho();
@@ -506,7 +402,6 @@ document.addEventListener("DOMContentLoaded", function () {
   const suporteForm = document.getElementById("form-suporte");
 
   suporteForm?.addEventListener("submit", function (evento) {
-
     evento.preventDefault();
 
     const nome = document.getElementById("nome-suporte")?.value.trim() || "";
@@ -529,27 +424,31 @@ document.addEventListener("DOMContentLoaded", function () {
     pronta.hidden = false;
     botao.hidden = false;
 
-    document.getElementById("suporte-status").textContent =
-      "Mensagem preparada. Copie para enviar ao atendimento.";
+    const suporteStatus = document.getElementById("suporte-status");
+
+    if (suporteStatus) {
+      suporteStatus.textContent =
+        "Mensagem preparada. Copie para enviar ao atendimento.";
+    }
   });
 
   document.getElementById("copiar-suporte")?.addEventListener(
     "click",
     function () {
-
       const texto =
         document.getElementById("mensagem-preparada")?.value || "";
 
       copiarTexto(texto, ok => {
+        const suporteStatus = document.getElementById("suporte-status");
 
-        document.getElementById("suporte-status").textContent =
-          ok
+        if (suporteStatus) {
+          suporteStatus.textContent = ok
             ? "Mensagem copiada!"
             : "Não foi possível copiar automaticamente.";
+        }
       });
     }
   );
 
   atualizarCarrinho();
-
 });
